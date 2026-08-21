@@ -1,12 +1,12 @@
 # Festivales Culturales por la Paz
 
-Proyecto web educativo para la materia Diseno por Computacion.
+Proyecto web educativo para la materia Diseño por Computación.
 
 ## Estructura
 
-- `index.html`: estructura semantica de la pagina.
+- `index.html`: estructura semántica de la página.
 - `css/styles.css`: estilos visuales y responsive.
-- `js/app.js`: datos, filtros, carousel, dialogo y localStorage.
+- `js/app.js`: datos, filtros, carousel, diálogo y localStorage.
 - `img/hero-pattern.svg`: imagen decorativa editable.
 
 ## Interacciones incluidas
@@ -14,11 +14,11 @@ Proyecto web educativo para la materia Diseno por Computacion.
 - Menu desplegable en pantallas chicas.
 - Slider/carousel con botones anterior y siguiente.
 - Filtros por disciplina.
-- Buscador dinamico.
+- Buscador dinámico.
 - Tarjetas generadas desde JavaScript.
-- Dialogo `<dialog>` para guardar el nombre del visitante con `localStorage`.
+- Diálogo `<dialog>` para guardar el nombre del visitante con `localStorage`.
 
-## Como editar
+## Cómo editar
 
 Para cambiar iniciativas, editar el arreglo `initiatives` dentro de `js/app.js`.
-Cada objeto controla nombre, disciplina, alcance, mision, fundadores, impacto y metricas.
+Cada objeto controla nombre, disciplina, alcance, misión, fundadores, impacto y métricas.

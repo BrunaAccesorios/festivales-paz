@@ -1,26 +1,26 @@
 const initiatives = [
   {
     name: "West-Eastern Divan Orchestra",
-    discipline: "Musica",
+    discipline: "Música",
     scope: "Internacional",
     initials: "WD",
     color: "#008f8c",
-    mission: "Reunir jovenes musicos de comunidades en conflicto para ensayar, dialogar y tocar juntos.",
+    mission: "Reunir jóvenes músicos de comunidades en conflicto para ensayar, dialogar y tocar juntos.",
     founders: "Daniel Barenboim y Edward Said",
-    impact: "Promueve escucha, cooperacion y educacion musical como herramientas de convivencia.",
+    impact: "Promueve escucha, cooperación y educación musical como herramientas de convivencia.",
     countries: 12,
     editions: 25,
     beneficiaries: 1200
   },
   {
-    name: "Tregua Olimpica",
+    name: "Tregua Olímpica",
     discipline: "Deporte",
     scope: "Global",
     initials: "TO",
     color: "#3b6fd8",
-    mission: "Usar el deporte olimpico como simbolo de encuentro pacifico entre paises y culturas.",
-    founders: "Comite Olimpico Internacional y Naciones Unidas",
-    impact: "Instala el deporte como lenguaje comun y promueve cooperacion durante los Juegos.",
+    mission: "Usar el deporte olímpico como símbolo de encuentro pacífico entre países y culturas.",
+    founders: "Comité Olímpico Internacional y Naciones Unidas",
+    impact: "Instala el deporte como lenguaje común y promueve cooperación durante los Juegos.",
     countries: 206,
     editions: 32,
     beneficiaries: 500000
@@ -31,7 +31,7 @@ const initiatives = [
     scope: "Local con alcance internacional",
     initials: "PF",
     color: "#e94f64",
-    mission: "Difundir peliculas sobre no violencia, derechos humanos, justicia social y cuidado del ambiente.",
+    mission: "Difundir películas sobre no violencia, derechos humanos, justicia social y cuidado del ambiente.",
     founders: "Activistas culturales de Chicago",
     impact: "Abre conversaciones comunitarias a partir del lenguaje audiovisual.",
     countries: 18,
@@ -44,7 +44,7 @@ const initiatives = [
     scope: "Comunitario",
     initials: "CK",
     color: "#f4b942",
-    mission: "Presentar comidas de paises con conflictos para acercar historias, sabores y conversaciones.",
+    mission: "Presentar comidas de países con conflictos para acercar historias, sabores y conversaciones.",
     founders: "Jon Rubin, Dawn Weleski y artistas colaboradores",
     impact: "Invita a conocer culturas desde una experiencia cotidiana y participativa.",
     countries: 7,
@@ -57,7 +57,7 @@ const initiatives = [
     scope: "Internacional",
     initials: "PS",
     color: "#4b9f5e",
-    mission: "Acompanhar artistas y narradores que crean proyectos publicos de paz.",
+    mission: "Acompañar artistas y narradores que crean proyectos públicos de paz.",
     founders: "Maya Soetoro-Ng y colaboradores",
     impact: "Impulsa relatos creativos que ayudan a imaginar sociedades mas justas.",
     countries: 9,
@@ -66,13 +66,13 @@ const initiatives = [
   },
   {
     name: "Playing for Change",
-    discipline: "Musica",
+    discipline: "Música",
     scope: "Global",
     initials: "PC",
     color: "#7b61ff",
-    mission: "Conectar musicos callejeros y comunidades del mundo a traves de canciones colaborativas.",
+    mission: "Conectar músicos callejeros y comunidades del mundo a través de canciones colaborativas.",
     founders: "Mark Johnson y Whitney Kroenke",
-    impact: "Financia educacion musical y celebra la diversidad cultural como puente de paz.",
+    impact: "Financia educación musical y celebra la diversidad cultural como puente de paz.",
     countries: 50,
     editions: 20,
     beneficiaries: 40000
@@ -81,8 +81,8 @@ const initiatives = [
 
 const slides = [
   {
-    title: "Musica como encuentro",
-    text: "Una orquesta, una cancion o un ensayo compartido pueden convertir la diferencia en practica de escucha.",
+    title: "Música como encuentro",
+    text: "Una orquesta, una canción o un ensayo compartido pueden convertir la diferencia en práctica de escucha.",
     color: "#008f8c"
   },
   {
@@ -131,11 +131,11 @@ function renderCards() {
           <div class="card-body">
             <span class="tag">${item.discipline} - ${item.scope}</span>
             <h3>${item.name}</h3>
-            <p><strong>Mision:</strong> ${item.mission}</p>
+            <p><strong>Misión:</strong> ${item.mission}</p>
             <p><strong>Fundadores:</strong> ${item.founders}</p>
             <p><strong>Impacto:</strong> ${item.impact}</p>
-            <div class="card-metrics" aria-label="Metricas de ${item.name}">
-              <div><strong>${item.countries}</strong><span>paises</span></div>
+            <div class="card-metrics" aria-label="Métricas de ${item.name}">
+              <div><strong>${item.countries}</strong><span>países</span></div>
               <div><strong>${item.editions}</strong><span>ediciones</span></div>
               <div><strong>${formatNumber(item.beneficiaries)}</strong><span>benef.</span></div>
             </div>
